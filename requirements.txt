@@ -1,0 +1,7 @@
+# Python Flask version requirements (if building with Flask instead of Next.js)
+Flask==2.3.3
+Flask-CORS==4.0.0
+pymongo==4.5.0
+python-dotenv==1.0.0
+bson==0.5.10
+datetime==5.2
